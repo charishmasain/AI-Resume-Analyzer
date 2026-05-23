@@ -1,0 +1,29 @@
+John Doe
+Software Engineer
+john.doe@email.com | (555) 123-4567 | linkedin.com/in/johndoe
+
+Summary
+Experienced software engineer with 5 years of experience in web development. Good at building applications and working with teams. I have done many projects and am looking for a new opportunity.
+
+Experience
+Senior Software Developer - TechCorp Inc.
+January 2022 - Present
+- Worked on the frontend of the application using React
+- Did code reviews for the team
+- Helped with deploying the application to production
+- Made improvements to the website performance
+
+Junior Developer - StartupXYZ
+June 2019 - December 2021
+- Built features for the web application
+- Fixed bugs reported by users
+- Attended daily standups and sprint planning meetings
+- Used Git for version control
+
+Education
+Bachelor of Science in Computer Science
+University of Technology - Graduated 2019
+GPA: 3.5/4.0
+
+Skills
+JavaScript, Python, React, Node.js, HTML, CSS, Git, SQL
